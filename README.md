@@ -48,6 +48,10 @@ Developed web services including resume builders and CRM systems. Introduced a m
   <img src="https://img.shields.io/badge/Java-1F2328?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
+### GitHub Stats:
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=KirillMikhailov442&layout=compact&langs_count=6)](https://github-stats-extended.vercel.app/api/top-langs?username=KirillMikhailov442&layout=compact&langs_count=6) [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=KirillMikhailov442&hide_title=true&show_icons=true&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=KirillMikhailov442&hide_title=true&show_icons=true&include_all_commits=true)
+
 ### Contact
 
 <a target="_blank" rel="noopener noreferrer" href="https://t.me/cripperMicher">Telegram</a> ·
