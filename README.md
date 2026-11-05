@@ -6,7 +6,7 @@
 
 ### About Me
 
-Computer Science student at **Perm State University (IKNT)**. Completed a program at **SITU** and participated in a **School 21 hackathon**.
+Computer Science student at **Perm State University (IKNT)**. Completed programs at **SITU** and **VK Education**.
 
 I enjoy designing thoughtful architecture and creating clean, polished user interfaces.
 
