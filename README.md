@@ -46,6 +46,7 @@ Developed web services including resume builders and CRM systems. Introduced a m
 <p>
   <img src="https://img.shields.io/badge/Python-1F2328?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-1F2328?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Go-1F2328?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
 </p>
 
 ### GitHub Stats:
