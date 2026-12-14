@@ -1,7 +1,7 @@
 <h1 align="center">Kirill Mikhailov</h1>
 
 <p align="center">
-  <strong>Frontend Developer</strong>
+  <strong>Full-stack Developer</strong>
 </p>
 
 ### About Me
