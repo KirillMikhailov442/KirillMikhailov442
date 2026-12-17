@@ -18,7 +18,7 @@ Worked on the interactive whiteboard engine for **[Unidraw](https://unidraw.io)*
 
 **Frontend Developer — [Script Agency](https://thescript.agency)**
 
-Developed web services including resume builders and CRM systems. Introduced a modern frontend stack to the team, conducted code reviews for junior developers, and led a development group.
+Developed web services including resume builders and [CRM systems](https://taskflow.thescript.agency). Introduced a modern frontend stack to the team, conducted code reviews for junior developers, and led a development group.
 
 ### Tech Stack
 
